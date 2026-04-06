@@ -1,0 +1,6 @@
+Company,H1B_Petitions,Approval_Rate,Label,LinkedIn_Signal
+Google,8000,97.0,GREEN,ERROR
+Meta,4000,96.0,GREEN,ERROR
+Apple,3500,95.0,GREEN,ERROR
+Amazon,20000,94.0,GREEN,ERROR
+Microsoft,15000,95.0,GREEN,ERROR

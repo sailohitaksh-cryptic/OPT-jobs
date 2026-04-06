@@ -1,0 +1,15 @@
+JOB SEARCH PIPELINE — SUMMARY
+========================================
+Timestamp      : 2026-04-06 01:30:14
+Total companies: 5
+GREEN          : 5
+YELLOW         : 0
+RED            : 0
+Emails generated: 5
+
+Per-company detail:
+  Google          GREEN   petitions= 8,000  approval=97.0%    linkedin=ERROR
+  Meta            GREEN   petitions= 4,000  approval=96.0%    linkedin=ERROR
+  Apple           GREEN   petitions= 3,500  approval=95.0%    linkedin=ERROR
+  Amazon          GREEN   petitions=20,000  approval=94.0%    linkedin=ERROR
+  Microsoft       GREEN   petitions=15,000  approval=95.0%    linkedin=ERROR
